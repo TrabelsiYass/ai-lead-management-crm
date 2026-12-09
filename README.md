@@ -15,16 +15,16 @@ The platform centralizes lead information, tracks sales pipeline progress, evalu
 ## Screenshots
 
 ### Main Dashboard
-![CRM Dashboard](ScreenShots/dashboard.png)
+![CRM Dashboard](ScreenShots/Dashboard.png)
 
 ### Sales Pipeline
-![Kanban Pipeline](screenshots/Sales_Pipeline.png)
+![Kanban Pipeline](ScreenShots/Sales_Pipeline.png)
 
 ### AI Lead Analysis
-![AI Lead Analysis](screenshots/Detailed_lead.png)
+![AI Lead Analysis](ScreenShots/Detailed_lead.png)
 
 ###Automation N8N
-![Automation N8N](screenshots/n8n_automation.png)
+![Automation N8N](ScreenShots/n8n_automation.png)
 
 
 ## Features
