@@ -10,6 +10,23 @@ AI Lead Management CRM is a full-stack application designed to simplify lead man
 
 The platform centralizes lead information, tracks sales pipeline progress, evaluates lead quality, and automates notifications.
 
+
+
+## Screenshots
+
+### Main Dashboard
+![CRM Dashboard](ScreenShots/dashboard.png)
+
+### Sales Pipeline
+![Kanban Pipeline](screenshots/Sales_Pipeline.png)
+
+### AI Lead Analysis
+![AI Lead Analysis](screenshots/Detailed_lead.png)
+
+###Automation N8N
+![Automation N8N](screenshots/n8n_automation.png)
+
+
 ## Features
 
 ### Lead Management
