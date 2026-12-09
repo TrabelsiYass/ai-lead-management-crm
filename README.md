@@ -15,7 +15,7 @@ The platform centralizes lead information, tracks sales pipeline progress, evalu
 ## Screenshots
 
 ### Main Dashboard
-![CRM Dashboard](ScreenShots/Dashboard.png)
+![CRM Dashboard](ScreenShots/Dashbord.png)
 
 ### Sales Pipeline
 ![Kanban Pipeline](ScreenShots/Sales_Pipeline.png)
@@ -25,6 +25,12 @@ The platform centralizes lead information, tracks sales pipeline progress, evalu
 
 ###Automation N8N
 ![Automation N8N](ScreenShots/n8n_automation.png)
+
+###Supabase DataBase 
+![Supabase DataBase](ScreenShots/Database_Supabase.png)
+
+####All the leads with exportation to CSV option 
+![All the leads with exportation to CSV option](ScreenShots/All_Leads_and_Exportation.png)
 
 
 ## Features
