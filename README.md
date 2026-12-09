@@ -23,13 +23,13 @@ The platform centralizes lead information, tracks sales pipeline progress, evalu
 ### AI Lead Analysis
 ![AI Lead Analysis](ScreenShots/Detailed_lead.png)
 
-###Automation N8N
+### Automation N8N
 ![Automation N8N](ScreenShots/n8n_automation.png)
 
-###Supabase DataBase 
+### Supabase DataBase 
 ![Supabase DataBase](ScreenShots/Database_Supabase.png)
 
-####All the leads with exportation to CSV option 
+#### All the leads with exportation to CSV option 
 ![All the leads with exportation to CSV option](ScreenShots/All_Leads_and_Exportation.png)
 
 
